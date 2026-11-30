@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dale la vuelta · El Derecho a Continuar</title>
+<title> El Derecho a Continuar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,7 +23,7 @@
   .lineas canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
   .lineas > .wrap { position: relative; }
 
-  /* Afiche */
+  /* Fondito */
   .afiche { background: var(--vino); min-height: 100vh; display: grid; align-items: end; padding: 3rem 0; }
   .afiche .wrap { width: 100%; }
   .titulo { background: var(--vino); display: inline-block; padding: 1.5rem 1.75rem 1.75rem; border-radius: 1rem; color: var(--lavanda); }
@@ -44,8 +44,10 @@
   h2 { font-family: 'Inter Tight', sans-serif; font-weight: 500; letter-spacing: -0.025em; font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.05; }
   .ref { font-size: .95rem; font-weight: 500; opacity: .85; margin-top: .35rem; }
   ol { list-style: none; margin-top: 2.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.25rem 3rem; }
-  li { display: grid; grid-template-columns: 4rem 1fr; gap: 1rem; align-items: start; }
-  .num { position: relative; font-weight: 300; font-family: 'Inter Tight', sans-serif; font-size: 2.6rem; line-height: 1; text-align: center; width: 4rem; height: 4rem; display: grid; place-items: center; }
+  li { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; align-items: start; }
+  .img { position: relative; display: block; width: 6rem; aspect-ratio: 1 / 1; border: 2px dashed currentColor; border-radius: .5rem; background: color-mix(in srgb, currentColor 10%, transparent); overflow: hidden; }
+  .img .ph { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 600; font-size: .85rem; letter-spacing: .05em; opacity: .8; }
+  .img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
   h3 { font-weight: 800; font-size: 1.1rem; line-height: 1.3; margin-bottom: .3rem; }
   li p { color: var(--desc); }
   mark { background: var(--lavanda); color: var(--vino); padding: 0 .25em; font-weight: 800; border-radius: 2px; }
@@ -59,7 +61,7 @@
   .contactos li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid rgba(105,4,55,.25); padding: .5rem 0; }
   .contactos li b { font-weight: 800; }
 
-  @media (max-width: 560px) { li { grid-template-columns: 3rem 1fr; } .num { width: 3rem; height: 3rem; font-size: 2rem; } }
+  @media (max-width: 560px) { li { grid-template-columns: 4.5rem 1fr; } .img { width: 4.5rem; } }
 </style>
 </head>
 <body>
@@ -87,13 +89,13 @@
     <h2 id="a">Reparación del Estado</h2>
     <p class="ref">Ley 21.565, 2023</p>
     <ol>
-      <li><span class="num">1</span><div><h3>Atención y reparación integral</h3><p>La ley busca crear y fortalecer las acciones del Estado para la atención y reparación integral de las víctimas.</p></div></li>
-      <li><span class="num">2</span><div><h3>Ser reconocida oficialmente como víctima</h3><p>El SernamEG calificó la condición de víctima. Esa calificación abre el acceso a los beneficios.</p></div></li>
-      <li><span class="num">3</span><div><h3>Acceso preferente a la protección social</h3><p>Las víctimas directas e indirectas tienen acceso preferente a las prestaciones sociales de las que sean usuarias.</p></div></li>
-      <li><span class="num">4</span><div><h3>Pensión de reparación para hijos e hijas (víctimas indirectas)</h3><p>Es una pensión mensual de <mark>$160.000</mark> para menores de 18 años, que se paga hasta que cumplan esa edad.</p></div></li>
-      <li><span class="num">5</span><div><h3>Compatibilidad de la pensión</h3><p>Es compatible con cualquier otra pensión o beneficio de seguridad social.</p></div></li>
-      <li><span class="num">6</span><div><h3>Trámite gratuito y abierto todo el año</h3><p>La solicitud se ingresa en el sitio web del SernamEG, sin costo.</p></div></li>
-      <li><span class="num">7</span><div><h3>Reconocimiento de la responsabilidad del Estado</h3><p>La ley busca resarcir el daño de las víctimas y sus familias, reconociendo la responsabilidad del Estado frente a la violencia que viven las mujeres.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 1</span><img src="img/1.png" alt="" onerror="this.remove()"></span><div><h3>Atención y reparación integral</h3><p>La ley busca crear y fortalecer las acciones del Estado para la atención y reparación integral de las víctimas.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 2</span><img src="img/2.png" alt="" onerror="this.remove()"></span><div><h3>Ser reconocida oficialmente como víctima</h3><p>El SernamEG calificó la condición de víctima. Esa calificación abre el acceso a los beneficios.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 3</span><img src="img/3.png" alt="" onerror="this.remove()"></span><div><h3>Acceso preferente a la protección social</h3><p>Las víctimas directas e indirectas tienen acceso preferente a las prestaciones sociales de las que sean usuarias.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 4</span><img src="img/4.png" alt="" onerror="this.remove()"></span><div><h3>Pensión de reparación para hijos e hijas (víctimas indirectas)</h3><p>Es una pensión mensual de <mark>$160.000</mark> para menores de 18 años, que se paga hasta que cumplan esa edad.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 5</span><img src="img/5.png" alt="" onerror="this.remove()"></span><div><h3>Compatibilidad de la pensión</h3><p>Es compatible con cualquier otra pensión o beneficio de seguridad social.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 6</span><img src="img/6.png" alt="" onerror="this.remove()"></span><div><h3>Trámite gratuito y abierto todo el año</h3><p>La solicitud se ingresa en el sitio web del SernamEG, sin costo.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 7</span><img src="img/7.png" alt="" onerror="this.remove()"></span><div><h3>Reconocimiento de la responsabilidad del Estado</h3><p>La ley busca resarcir el daño de las víctimas y sus familias, reconociendo la responsabilidad del Estado frente a la violencia que viven las mujeres.</p></div></li>
     </ol>
   </div>
 </section>
@@ -103,9 +105,9 @@
     <h2 id="b">Derechos laborales</h2>
     <p class="ref">Sobrevivientes de femicidio frustrado</p>
     <ol>
-      <li><span class="num">8</span><div><h3>Fuero laboral</h3><p>Desde el hecho y hasta un año después.</p></div></li>
-      <li><span class="num">9</span><div><h3>Adecuación temporal de funciones mientras dure el fuero</h3><p>Sirve para permitir la reparación y protección de la víctima.</p></div></li>
-      <li><span class="num">10</span><div><h3>Permiso para asistir a diligencias</h3><p>La comparecencia en investigaciones o procedimientos judiciales, cuando es requerida, queda justificada. La ley da además un permiso especial a otras víctimas para justificar su ausencia laboral.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 8</span><img src="img/8.png" alt="" onerror="this.remove()"></span><div><h3>Fuero laboral</h3><p>Desde el hecho y hasta un año después.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 9</span><img src="img/9.png" alt="" onerror="this.remove()"></span><div><h3>Adecuación temporal de funciones mientras dure el fuero</h3><p>Sirve para permitir la reparación y protección de la víctima.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 10</span><img src="img/10.png" alt="" onerror="this.remove()"></span><div><h3>Permiso para asistir a diligencias</h3><p>La comparecencia en investigaciones o procedimientos judiciales, cuando es requerida, queda justificada. La ley da además un permiso especial a otras víctimas para justificar su ausencia laboral.</p></div></li>
     </ol>
   </div>
 </section>
@@ -115,12 +117,12 @@
     <h2 id="c">Derechos en el proceso penal</h2>
     <p class="ref">Art. 109 y 109 bis CPP y Ley Antonia</p>
     <ol>
-      <li><span class="num">11</span><div><h3>Asistencia y representación judicial</h3><p>Se agrega a los derechos generales de toda víctima en delitos de violencia contra las mujeres.</p></div></li>
-      <li><span class="num">12</span><div><h3>Información clara, oportuna y completa de la causa</h3><p>También sobre la libertad condicional y los permisos de salida del condenado.</p></div></li>
-      <li><span class="num">13</span><div><h3>Protección de datos personales, intimidad y honra, propios y de hijos e hijas</h3><p>Rige desde la denuncia.</p></div></li>
-      <li><span class="num">14</span><div><h3>Atención por personal capacitado de Carabineros, PDI y Ministerio Público</h3><p>Para evitar la revictimización.</p></div></li>
-      <li><span class="num">15</span><div><h3>Medidas de protección y cautelares</h3><p>Por ejemplo, prohibición de acercamiento.</p></div></li>
-      <li><span class="num">16</span><div><h3>Perseguir responsabilidad civil</h3><p>Es decir, demandar una indemnización por el daño.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 11</span><img src="img/11.png" alt="" onerror="this.remove()"></span><div><h3>Asistencia y representación judicial</h3><p>Se agrega a los derechos generales de toda víctima en delitos de violencia contra las mujeres.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 12</span><img src="img/12.png" alt="" onerror="this.remove()"></span><div><h3>Información clara, oportuna y completa de la causa</h3><p>También sobre la libertad condicional y los permisos de salida del condenado.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 13</span><img src="img/13.png" alt="" onerror="this.remove()"></span><div><h3>Protección de datos personales, intimidad y honra, propios y de hijos e hijas</h3><p>Rige desde la denuncia.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 14</span><img src="img/14.png" alt="" onerror="this.remove()"></span><div><h3>Atención por personal capacitado de Carabineros, PDI y Ministerio Público</h3><p>Para evitar la revictimización.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 15</span><img src="img/15.png" alt="" onerror="this.remove()"></span><div><h3>Medidas de protección y cautelares</h3><p>Por ejemplo, prohibición de acercamiento.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 16</span><img src="img/16.png" alt="" onerror="this.remove()"></span><div><h3>Perseguir responsabilidad civil</h3><p>Es decir, demandar una indemnización por el daño.</p></div></li>
     </ol>
   </div>
 </section>
@@ -129,8 +131,8 @@
   <div class="wrap">
     <h2 id="d">Apoyo psicosocial y protección de la familia</h2>
     <ol>
-      <li><span class="num">17</span><div><h3>Atención psicosocial especializada</h3><p>El Programa de Apoyo a Víctimas atiende a víctimas directas de femicidios frustrados y a víctimas indirectas de femicidios consumados.</p></div></li>
-      <li><span class="num">18</span><div><h3>Protección de hijos e hijas frente al agresor</h3><p>La ley establece la suspensión y privación de derechos y responsabilidades parentales para quienes cometan este delito.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 17</span><img src="img/17.png" alt="" onerror="this.remove()"></span><div><h3>Atención psicosocial especializada</h3><p>El Programa de Apoyo a Víctimas atiende a víctimas directas de femicidios frustrados y a víctimas indirectas de femicidios consumados.</p></div></li>
+      <li><span class="img"><span class="ph">IMG 18</span><img src="img/18.png" alt="" onerror="this.remove()"></span><div><h3>Protección de hijos e hijas frente al agresor</h3><p>La ley establece la suspensión y privación de derechos y responsabilidades parentales para quienes cometan este delito.</p></div></li>
     </ol>
   </div>
 </section>
