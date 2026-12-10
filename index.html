@@ -12,8 +12,8 @@
      Guarda tus archivos en la carpeta fonts/ junto a este HTML y cambia
      los nombres 'MiTipografia-Regular' y 'MiTipografia-Bold' por los de tu fuente. */
   @font-face {
-    font-family: 'Arsenica';
-    src: url('ArsenicaTrial-Demibold.ttf') format('truetype'), 
+    font-family: 'ArsenicaTrial';
+    src: url('ArsenicaTrial-Extrabold.ttf') format('truetype'), 
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -31,7 +31,7 @@
   .afiche { background: var(--vino); color: var(--lavanda); min-height: 100vh; display: flex; align-items: center; padding: 3rem 0; }
   .afiche .wrap { width: 100%; display: grid; gap: 2rem; }
   .afiche .sup { font-weight: 400; font-style: italic; color: var(--blanco); max-width: 22ch; }
-  .afiche h1 { font-family: 'Arsenica', 'SrsenicaTrial-Demibold',if  serif; font-weight: 400; color: var(--blanco); text-transform: uppercase; font-size: clamp(3.2rem, 12vw, 9.5rem); line-height: .9; letter-spacing: .01em; text-shadow: 0 0 30px var(--vino), 0 0 12px var(--vino); }
+  .afiche h1 { font-family: 'ArsenicaTrial', 'SrsenicaTrial-Extrabold',if  serif; font-weight: 400; color: var(--blanco); text-transform: uppercase; font-size: clamp(3.2rem, 12vw, 9.5rem); line-height: .9; letter-spacing: .01em; text-shadow: 0 0 30px var(--vino), 0 0 12px var(--vino); }
   .afiche h1 span { display: block; }
   .afiche .pie { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; }
   .afiche .pie p { background: rgba(115,18,62,.82); padding: .75rem 1rem; border-radius: .5rem; font-size: 1rem; }
