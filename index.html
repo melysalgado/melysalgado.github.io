@@ -8,9 +8,30 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+  /* ===== TIPOGRAFÍA DESDE ARCHIVO =====
+     Guarda tus archivos en la carpeta fonts/ junto a este HTML y cambia
+     los nombres 'MiTipografia-Regular' y 'MiTipografia-Bold' por los de tu fuente. */
+  @font-face {
+    font-family: 'MiTipografia';
+    src: url('fonts/MiTipografia-Regular.woff2') format('woff2'),
+         url('fonts/MiTipografia-Regular.woff') format('woff'),
+         url('fonts/MiTipografia-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'MiTipografia';
+    src: url('fonts/MiTipografia-Bold.woff2') format('woff2'),
+         url('fonts/MiTipografia-Bold.woff') format('woff'),
+         url('fonts/MiTipografia-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+  }
   :root { --vino:#73123e; --coral:#cc4049; --lavanda:#d9cde5; --oro:#E3B25B; --blanco:#fff; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--blanco); font-family: 'Inter Tight', sans-serif; font-weight: 300; font-size: 1.1rem; line-height: 1.5; }
+  body { background: var(--blanco); font-family: 'MiTipografia', 'Inter Tight', sans-serif; font-weight: 300; font-size: 1.1rem; line-height: 1.5; }
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; }
   .lineas { position: relative; overflow: hidden; }
   .lineas canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
@@ -20,10 +41,10 @@
   .afiche { background: var(--vino); color: var(--lavanda); min-height: 100vh; display: flex; align-items: center; padding: 3rem 0; }
   .afiche .wrap { width: 100%; display: grid; gap: 2rem; }
   .afiche .sup { font-weight: 400; font-style: italic; color: var(--blanco); max-width: 22ch; }
-  .afiche h1 { font-family: 'DM Serif Display', serif; font-weight: 400; color: var(--blanco); text-transform: uppercase; font-size: clamp(3.2rem, 12vw, 9.5rem); line-height: .9; letter-spacing: .01em; text-shadow: 0 0 30px var(--vino), 0 0 12px var(--vino); }
+  .afiche h1 { font-family: 'MiTipografia', 'DM Serif Display', serif; font-weight: 400; color: var(--blanco); text-transform: uppercase; font-size: clamp(3.2rem, 12vw, 9.5rem); line-height: .9; letter-spacing: .01em; text-shadow: 0 0 30px var(--vino), 0 0 12px var(--vino); }
   .afiche h1 span { display: block; }
   .afiche .pie { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; }
-  .afiche .pie p { background: rgba(105,4,55,.82); padding: .75rem 1rem; border-radius: .5rem; font-size: 1rem; }
+  .afiche .pie p { background: rgba(115,18,62,.82); padding: .75rem 1rem; border-radius: .5rem; font-size: 1rem; }
   .afiche .pie .fuerte { color: var(--blanco); font-weight: 600; }
   .marca { font-weight: 700; color: var(--blanco); line-height: 1.1; font-size: .95rem; letter-spacing: -.01em; }
   .marca small { display: block; font-weight: 400; font-size: .6rem; letter-spacing: .12em; text-transform: uppercase; }
@@ -49,10 +70,10 @@
   .cierre .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem; }
   .cierre h2 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin-bottom: 1rem; }
   .cierre ul { list-style: none; }
-  .cierre li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid rgba(214,196,224,.3); padding: .5rem 0; }
+  .cierre li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px solid rgba(217,205,229,.3); padding: .5rem 0; }
   .cierre li b { font-weight: 600; color: var(--blanco); }
   .final { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
-  .final .titulo { font-family: 'DM Serif Display', serif; text-transform: uppercase; color: var(--blanco); font-size: clamp(1.6rem, 5vw, 2.6rem); line-height: .95; }
+  .final .titulo { font-family: 'MiTipografia', 'DM Serif Display', serif; text-transform: uppercase; color: var(--blanco); font-size: clamp(1.6rem, 5vw, 2.6rem); line-height: .95; }
   .final .lee { letter-spacing: .08em; font-weight: 500; font-size: .9rem; text-transform: uppercase; }
 
   @media (max-width: 560px) { li { grid-template-columns: 4.5rem 1fr; } .img { width: 4.5rem; } }
@@ -60,7 +81,7 @@
 </head>
 <body>
 
-<header class="afiche lineas" data-modo="pétalos" data-fondo="#690437" data-linea="rgba(236,220,240,.7)" data-oro="rgba(227,178,91,.55)">
+<header class="afiche lineas" data-modo="pétalos" data-fondo="#73123e" data-linea="rgba(236,220,240,.7)" data-oro="rgba(227,178,91,.55)">
   <canvas aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="marca">Data Justa<small>Núcleo Milenio</small></div>
@@ -102,7 +123,7 @@
 </ol></div></section>
 
 
-<footer class="cierre lineas" data-modo="olas" data-fondo="#690437" data-oro="rgba(227,178,91,.6)">
+<footer class="cierre lineas" data-modo="olas" data-fondo="#73123e" data-oro="rgba(227,178,91,.6)">
   <canvas aria-hidden="true"></canvas>
   <div class="wrap">
     <div>
